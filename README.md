@@ -29,7 +29,7 @@ Two tables joined on `borrower_id` (one borrower can have multiple loans):
 
 Default rates fall at every step as credit score rises. Borrowers scoring 520-599 are 19% of the loan book but account for 39% of all defaults.
 
-![Default rate by credit score bucket](images/default_rate_by_credit_score.png)
+![Default rate by credit score bucket](images/output_20_0.png)
 
 | Credit score | Loans | Default rate |
 |---|---|---|
@@ -45,7 +45,7 @@ Only the 750+ bucket meets the 12% target on its own.
 
 Default risk is flat and relatively low below a DTI of 40%, then rises sharply. Loans under 40% DTI default at **12.9%**, versus **31.5%** at 40% or higher. Borrowers with a DTI of 60% or more are 28% of the book but 42% of all defaults.
 
-![DTI ratio by default status](images/dti_by_default_status.png)
+![DTI ratio by default status](images/output_29_0.png)
 
 | DTI | Default rate |
 |---|---|
